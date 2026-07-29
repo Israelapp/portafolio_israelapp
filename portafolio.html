@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Israel Castillo — Fullstack Developer</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;700;800&display=swap"
+    rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+  <div class="orb orb1"></div>
+  <div class="orb orb2"></div>
+
+  <!-- Nav -->
+  <nav>
+    <div class="logo">&lt;<span>Israel Castillo</span> /&gt;</div>
+    <ul>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Proyectos</a></li>
+      <li><a href="#contact">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <div id="hero">
+    <div class="hero-content">
+      <div class="hero-tag">Disponible para trabajar</div>
+      <h1>Hola, soy<br><span class="highlight">Israel Alfonso Castillo Montes de Oca</span></h1>
+      <p class="hero-sub">
+        Fullstack Developer apasionado por construir productos digitales completos —
+        desde la base de datos hasta la interfaz. Me gusta el código limpio y las soluciones que escalan.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn-primary">Ver proyectos →</a>
+        <a href="#contact" class="btn-ghost">Contactarme</a>
+      </div>
+    </div>
+    <div class="scroll-hint">scroll</div>
+  </div>
+
+  <!-- Skills -->
+  <section id="skills">
+    <p class="section-label reveal">// habilidades</p>
+    <h2 class="section-title reveal">Lo que sé hacer</h2>
+    <div class="skills-grid">
+      <div class="skill-card reveal">
+        <div class="skill-icon">⚡</div>
+        <h3>Frontend</h3>
+        <div class="skill-tags">
+          <span class="tag">React</span>
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">JavaScript</span>
+        </div>
+      </div>
+      <div class="skill-card reveal" style="transition-delay:0.1s">
+        <div class="skill-icon">🛠️</div>
+        <h3>Backend</h3>
+        <div class="skill-tags">
+          <span class="tag">Node.js</span>
+          <span class="tag">Python</span>
+          <span class="tag">Express</span>
+          <span class="tag">REST APIs</span>
+        </div>
+      </div>
+      <div class="skill-card reveal" style="transition-delay:0.2s">
+        <div class="skill-icon">🗄️</div>
+        <h3>Bases de datos</h3>
+        <div class="skill-tags">
+          <span class="tag">PostgreSQL</span>
+          <span class="tag">MongoDB</span>
+          <span class="tag">MySQL</span>
+          <span class="tag">Redis</span>
+        </div>
+      </div>
+      <div class="skill-card reveal" style="transition-delay:0.3s">
+        <div class="skill-icon">☁️</div>
+        <h3>Herramientas</h3>
+        <div class="skill-tags">
+          <span class="tag">Git</span>
+          <span class="tag">Docker</span>
+          <span class="tag">GitHub</span>
+          <span class="tag">Linux</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <p class="section-label reveal">// proyectos</p>
+    <h2 class="section-title reveal">Mis proyectos</h2>
+    <div class="projects-grid">
+
+      <!-- Proyecto de ejemplo 1 -->
+      <div class="project-card reveal">
+        <div class="project-num">01 — proyecto</div>
+        <h3>App de gestión de tareas</h3>
+        <p>Aplicación fullstack para organizar tareas con autenticación de usuarios, notificaciones en tiempo real y
+          dashboard de productividad.</p>
+        <div class="project-footer">
+          <div class="project-tags">
+            <span class="tag">React</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">MongoDB</span>
+          </div>
+          <a href="#" class="project-link">Ver proyecto →</a>
+        </div>
+      </div>
+
+      <!-- Proyecto de ejemplo 2 -->
+      <div class="project-card reveal" style="transition-delay:0.1s">
+        <div class="project-num">02 — proyecto</div>
+        <h3>API de e-commerce</h3>
+        <p>Backend completo para una tienda online: catálogo de productos, carrito, pagos con Stripe y panel de
+          administración.</p>
+        <div class="project-footer">
+          <div class="project-tags">
+            <span class="tag">Python</span>
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">Docker</span>
+          </div>
+          <a href="#" class="project-link">Ver proyecto →</a>
+        </div>
+      </div>
+
+      <!-- Slot vacío — para que el usuario añada su propio proyecto -->
+      <div class="project-card empty reveal" style="transition-delay:0.2s">
+        <div class="empty-icon">＋</div>
+        <h3 style="color:var(--muted)">Tu próximo proyecto</h3>
+        <p>Aquí irá tu proyecto real cuando lo tengas listo.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="contact-card reveal">
+      <p class="section-label" style="margin-bottom:1rem">// contacto</p>
+      <h2>¿Trabajamos<br><span
+          style="background:linear-gradient(135deg,var(--accent),var(--accent2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">juntos?</span>
+      </h2>
+      <p>
+        Estoy buscando mi primera oportunidad como desarrollador. Si tienes un proyecto
+        o una vacante, estaré encantado de hablar contigo.
+      </p>
+      <div class="contact-links">
+        <a href="mailto:israelcastillo14c@email.com" class="btn-primary">israelcastillo14c@email.com →</a>
+        <a href="https://github.com/tuusuario" class="btn-ghost" target="_blank">GitHub</a>
+        <a href="https://linkedin.com/in/tuusuario" class="btn-ghost" target="_blank">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span>&lt;Israel Castillo /&gt; — 2026</span>
+    <span>Hecho con ❤️ y mucho código</span>
+  </footer>
+ <script src="app.js"></script>
+
+</body>
+
+</html>
