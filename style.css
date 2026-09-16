@@ -280,6 +280,16 @@ h1 .highlight {
     transform: translateY(-2px);
 }
 
+.project-card::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(0, 229, 255, 0.03), rgba(124, 58, 237, 0.03));
+    opacity: 0;
+    transition: opacity 0.3s;
+    pointer-events: none;
+}
+
 .scroll-hint {
     position: absolute;
     bottom: 2.5rem;
