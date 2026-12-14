@@ -4,197 +4,674 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Portafolio de Israel Castillo, desarrollador fullstack en España. Aplicaciones web en producción con React, TypeScript, Python y SQL.">
+  <meta name="author" content="Israel Castillo">
+  <meta name="theme-color" content="#070a10">
+  <link rel="canonical" href="https://portafolio-israelapp.vercel.app/">
+  <meta property="og:title" content="Israel Castillo — Fullstack Developer">
+  <meta property="og:description"
+    content="Del dato a la interfaz: productos web completos, en producción y cuidados al detalle.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:url" content="https://portafolio-israelapp.vercel.app/">
   <title>Israel Castillo — Fullstack Developer</title>
+  <script>document.documentElement.classList.add('js');</script>
+
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23070a10'/%3E%3Cpath d='M24 20 14 32l10 12M40 20l10 12-10 12M36 16l-8 32' stroke='%2322d3ee' stroke-width='4' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;700;800&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Mono:wght@400;700&family=Syne:wght@600;700;800&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
-  <div class="cursor" id="cursor"></div>
-  <div class="cursor-ring" id="cursorRing"></div>
-  <div class="orb orb1"></div>
-  <div class="orb orb2"></div>
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+  <div class="orb orb1" aria-hidden="true"></div>
+  <div class="orb orb2" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
   <!-- Nav -->
-  <nav>
-    <div class="logo">&lt;<span>Israel Castillo</span> /&gt;</div>
-    <ul>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#projects">Proyectos</a></li>
-      <li><a href="#contact">Contacto</a></li>
-    </ul>
-  </nav>
+  <header class="site-header" id="siteHeader">
+    <nav class="container nav" aria-label="Navegación principal">
+      <a class="logo" href="#inicio">
+        <span class="logo-mark" aria-hidden="true">&lt;/&gt;</span>
+        <span class="logo-name">israel<span class="logo-dot">.</span>castillo</span>
+      </a>
 
-  <!-- Hero -->
-  <div id="hero">
-    <div class="hero-content">
-      <div class="hero-tag">Disponible para trabajar</div>
-      <h1>Hola, soy<br><span class="highlight">Israel Alfonso Castillo Montes de Oca</span></h1>
-      <p class="hero-sub">
-        Fullstack Developer apasionado por construir productos digitales completos —
-        desde la base de datos hasta la interfaz. Me gusta el código limpio y las soluciones que escalan.
-      </p>
-      <div class="hero-actions">
-        <a href="#projects" class="btn-primary">Ver proyectos →</a>
-        <a href="#contact" class="btn-ghost">Contactarme</a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">
+        <span class="sr-only">Abrir menú</span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#sobre-mi" data-nav>Sobre mí</a></li>
+        <li><a href="#proyectos" data-nav>Proyectos</a></li>
+        <li><a href="#stack" data-nav>Stack</a></li>
+        <li><a href="#contacto" data-nav>Contacto</a></li>
+        <li class="nav-cta"><a class="btn btn-small btn-primary" href="#contacto">Hablemos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido">
+
+    <!-- Hero -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-tag"><span class="dot" aria-hidden="true"></span> Disponible para trabajar</p>
+          <h1 id="hero-title">
+            Del dato<br>
+            a la interfaz,<br>
+            <span class="gradient-text">productos<br>reales.</span>
+          </h1>
+          <p class="hero-sub">
+            Soy <strong>Israel Castillo</strong>, ingeniero informático y desarrollador fullstack en España.
+            Construyo aplicaciones web completas —APIs, bases de datos e interfaces— que resuelven problemas
+            concretos, cuidando rendimiento, accesibilidad y detalle.
+          </p>
+          <div class="hero-actions">
+            <a href="#proyectos" class="btn btn-primary">Ver proyectos <span aria-hidden="true">→</span></a>
+            <a href="#contacto" class="btn btn-ghost">Contactarme</a>
+          </div>
+          <ul class="hero-meta" aria-label="Resumen profesional">
+            <li><strong>React + TypeScript</strong><span>Frontend</span></li>
+            <li><strong>Python + FastAPI</strong><span>Backend</span></li>
+            <li><strong>SQL</strong><span>Datos</span></li>
+            <li><strong>España</strong><span>Base</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <div class="terminal" id="heroTerminal">
+            <div class="terminal-bar">
+              <span class="terminal-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="terminal-title">israel@portfolio — zsh</span>
+            </div>
+            <pre class="terminal-body" aria-label="Perfil en formato de terminal"><span class="t-prompt">~/portfolio</span> <span class="t-cmd">whoami</span>
+<span class="t-out">israel.castillo</span>
+
+<span class="t-prompt">~/portfolio</span> <span class="t-cmd">cat perfil.json</span>
+<span class="t-brace">{</span>
+  <span class="t-key">"rol"</span>: <span class="t-str">"Fullstack Developer"</span>,
+  <span class="t-key">"base"</span>: <span class="t-str">"España"</span>,
+  <span class="t-key">"stack"</span>: [<span class="t-str">"React"</span>, <span class="t-str">"TypeScript"</span>,
+            <span class="t-str">"Python"</span>, <span class="t-str">"FastAPI"</span>, <span class="t-str">"SQL"</span>],
+  <span class="t-key">"enfoque"</span>: <span class="t-str">"producto, rendimiento y accesibilidad"</span>,
+  <span class="t-key">"estado"</span>: <span class="t-ok">"abierto a oportunidades"</span>
+<span class="t-brace">}</span>
+
+<span class="t-prompt">~/portfolio</span> <span class="t-caret" aria-hidden="true"></span></pre>
+          </div>
+
+          <div class="hero-badges" aria-hidden="true">
+            <span class="float-badge float-badge--1">⚡ 4 proyectos publicados</span>
+            <span class="float-badge float-badge--2">✔ En producción</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>React</span><span>TypeScript</span><span>Next.js</span><span>JavaScript</span><span>Python</span>
+        <span>FastAPI</span><span>Flask</span><span>Node.js</span><span>SQLAlchemy</span><span>PostgreSQL</span>
+        <span>MySQL</span><span>MongoDB</span><span>Tailwind</span><span>Vite</span><span>Git</span>
+        <span>Docker</span><span>Linux</span><span>Vercel</span>
+        <span>React</span><span>TypeScript</span><span>Next.js</span><span>JavaScript</span><span>Python</span>
+        <span>FastAPI</span><span>Flask</span><span>Node.js</span><span>SQLAlchemy</span><span>PostgreSQL</span>
+        <span>MySQL</span><span>MongoDB</span><span>Tailwind</span><span>Vite</span><span>Git</span>
+        <span>Docker</span><span>Linux</span><span>Vercel</span>
       </div>
     </div>
-    <div class="scroll-hint">scroll</div>
-  </div>
 
-  <!-- Skills -->
-  <section id="skills">
-    <p class="section-label reveal">// habilidades</p>
-    <h2 class="section-title reveal">Lo que sé hacer</h2>
-    <div class="skills-grid">
-      <div class="skill-card reveal">
-        <div class="skill-icon">⚡</div>
-        <h3>Frontend</h3>
-        <div class="skill-tags">
-          <span class="tag">React</span>
-          <span class="tag">HTML</span>
-          <span class="tag">CSS</span>
-          <span class="tag">JavaScript</span>
-          <span class="tag">TypeScript</span>
-        </div>
-      </div>
-      <div class="skill-card reveal" style="transition-delay:0.1s">
-        <div class="skill-icon">🛠️</div>
-        <h3>Backend</h3>
-        <div class="skill-tags">
-          <span class="tag">Node.js</span>
-          <span class="tag">Python</span>
-          <span class="tag">Express</span>
-          <span class="tag">REST APIs</span>
-        </div>
-      </div>
-      <div class="skill-card reveal" style="transition-delay:0.2s">
-        <div class="skill-icon">🗄️</div>
-        <h3>Bases de datos</h3>
-        <div class="skill-tags">
-          <span class="tag">PostgreSQL</span>
-          <span class="tag">MongoDB</span>
-          <span class="tag">MySQL</span>
-          <span class="tag">Redis</span>
-        </div>
-      </div>
-      <div class="skill-card reveal" style="transition-delay:0.3s">
-        <div class="skill-icon">☁️</div>
-        <h3>Herramientas</h3>
-        <div class="skill-tags">
-          <span class="tag">Git</span>
-          <span class="tag">Docker</span>
-          <span class="tag">GitHub</span>
-          <span class="tag">Linux</span>
-        </div>
-      </div>
-    </div>
-  </section>
+    <!-- About -->
+    <section class="section" id="sobre-mi" aria-labelledby="about-title">
+      <div class="container">
+        <p class="section-label reveal">// sobre mí</p>
+        <div class="about-grid">
+          <div class="about-copy">
+            <h2 class="section-title reveal" id="about-title">Desarrollo con mentalidad de producto</h2>
+            <p class="reveal">
+              Soy ingeniero informático y desarrollador fullstack, con trayectoria previa en soporte técnico y
+              análisis de sistemas. Esa experiencia se nota en cómo abordo cada proyecto: entiendo la operativa,
+              priorizo incidencias y construyo pensando en quien lo va a usar y mantener.
+            </p>
+            <p class="reveal">
+              Me interesa el producto completo, no solo una capa. Disfruto igual diseñando una API limpia que
+              puliendo el último detalle de una interfaz. He construido aplicaciones en producción para una
+              barbería, un negocio de recargas de agua en Venezuela y un centro de control IT; trabajo con
+              <strong>React, TypeScript, Python y SQL</strong> y cuido el rendimiento, la accesibilidad y el código
+              legible.
+            </p>
 
-  <!-- Projects -->
-  <section id="projects">
-    <p class="section-label reveal">// proyectos</p>
-    <h2 class="section-title reveal">Mis proyectos</h2>
-    <div class="projects-grid">
-
-      <!-- Proyecto de ejemplo 1 -->
-      <div class="project-card reveal">
-        <div class="project-num">01 — proyecto</div>
-        <h3>App de gestión de Reservas</h3>
-        <p>Sistema de reservas online en producción para una barbería real en España, diseñado para eliminar la gestión
-          manual de citas por teléfono y WhatsApp.</p>
-        <div class="project-footer">
-          <div class="project-tags">
-            <span class="tag">JavaScript</span>
-            <span class="tag">React</span>
-            <span class="tag">Next.js</span>
-            <span class="tag">Python</span>
-            <span class="tag">Flask</span>
+            <ul class="principles reveal" aria-label="Cómo trabajo">
+              <li><span class="principle-icon" aria-hidden="true">◇</span> Código claro y mantenible</li>
+              <li><span class="principle-icon" aria-hidden="true">◇</span> Interfaces accesibles y responsive</li>
+              <li><span class="principle-icon" aria-hidden="true">◇</span> Del diseño al deploy en producción</li>
+            </ul>
           </div>
-          <a href="https://www.dukybarber.es/" class="project-link">Ver proyecto →</a>
+
+          <aside class="profile-card reveal" aria-label="Tarjeta de perfil">
+            <div class="profile-glow" aria-hidden="true"></div>
+            <div class="profile-avatar" aria-hidden="true">IC</div>
+            <h3>Israel Alfonso Castillo Montes de Oca</h3>
+            <p class="profile-role">Fullstack Developer · Ingeniero Informático</p>
+            <p class="profile-location">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+                <path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11Z" />
+                <circle cx="12" cy="10" r="2.5" />
+              </svg>
+              España
+            </p>
+            <div class="profile-links">
+              <a href="https://github.com/Israelapp" target="_blank" rel="noopener">GitHub ↗</a>
+              <a href="https://www.linkedin.com/in/israel-alfonso-castillo-montes-de-oca-89a504352/" target="_blank"
+                rel="noopener">LinkedIn ↗</a>
+            </div>
+          </aside>
+        </div>
+
+        <ol class="timeline" aria-label="Recorrido profesional">
+          <li class="reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div>
+              <p class="timeline-when">Trayectoria</p>
+              <h3>Ingeniero Informático · Soporte y sistemas</h3>
+              <p>Base en soporte técnico y análisis de sistemas: incidencias, procesos y una mirada operativa de la
+                tecnología.</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div>
+              <p class="timeline-when">Formación</p>
+              <h3>Desarrollo Fullstack · 4Geeks Academy</h3>
+              <p>JavaScript, React, Python, Flask, SQL, Git y trabajo en equipo con metodologías ágiles.</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div>
+              <p class="timeline-when">Actualidad</p>
+              <h3>Proyectos reales en producción</h3>
+              <p>Aplicaciones web para negocios reales, desde la idea y el modelo de datos hasta el deploy y el
+                mantenimiento.</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div>
+              <p class="timeline-when">Ahora</p>
+              <h3>Abierto a mi primera oportunidad</h3>
+              <p>Buscando un equipo donde seguir creciendo como desarrollador fullstack y aportar desde el primer
+                día.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section section-projects" id="proyectos" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-label reveal">// proyectos</p>
+            <h2 class="section-title reveal" id="projects-title">Cosas que he construido</h2>
+          </div>
+          <p class="section-desc reveal">Selección de aplicaciones reales y proyectos colaborativos. Cada una
+            resuelve un problema concreto.</p>
+        </div>
+
+        <!-- Featured: MIT / DNT -->
+        <article class="project project-featured reveal">
+          <div class="project-visual project-visual--featured" aria-hidden="true">
+            <div class="mock mock-dashboard">
+              <div class="mock-topbar">
+                <span class="mock-dots"><i></i><i></i><i></i></span>
+                <span class="mock-url">centro-control-it</span>
+              </div>
+              <div class="mock-app">
+                <aside class="mock-side">
+                  <span class="mock-brand">◈ MIT</span>
+                  <span class="mock-nav-item is-active">Panel</span>
+                  <span class="mock-nav-item">Entradas</span>
+                  <span class="mock-nav-item">Llamadas</span>
+                  <span class="mock-nav-item">Pedidos</span>
+                  <span class="mock-nav-item">Ajustes</span>
+                </aside>
+                <div class="mock-main">
+                  <div class="mock-head">
+                    <div>
+                      <span class="mock-eyebrow">CENTRO DE CONTROL</span>
+                      <span class="mock-h">Gestión IT</span>
+                    </div>
+                    <span class="mock-pill">+ Nueva entrada</span>
+                  </div>
+                  <div class="mock-kpis">
+                    <div class="mock-kpi"><span>Abiertas</span><strong>18</strong><em>+4 hoy</em></div>
+                    <div class="mock-kpi"><span>En curso</span><strong>07</strong><em>Prioridad alta</em></div>
+                    <div class="mock-kpi"><span>Resueltas</span><strong>126</strong><em>Este mes</em></div>
+                  </div>
+                  <div class="mock-table">
+                    <div class="mock-row mock-row--head"><span>Equipo</span><span>Estado</span><span>Prioridad</span></div>
+                    <div class="mock-row"><span>Portátil · Lenovo</span><span><i class="mock-tag ok">En curso</i></span><span><i class="mock-tag warn">Alta</i></span></div>
+                    <div class="mock-row"><span>Impresora · HP</span><span><i class="mock-tag ok">Resuelta</i></span><span><i class="mock-tag">Media</i></span></div>
+                    <div class="mock-row"><span>Monitor · Dell</span><span><i class="mock-tag ok">En curso</i></span><span><i class="mock-tag warn">Alta</i></span></div>
+                  </div>
+                  <div class="mock-chart">
+                    <span style="--h:38%"></span><span style="--h:62%"></span><span style="--h:48%"></span>
+                    <span style="--h:84%"></span><span style="--h:56%"></span><span style="--h:72%"></span>
+                    <span style="--h:44%"></span><span style="--h:92%"></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-body">
+            <div class="project-badges">
+              <span class="badge badge-live"><span class="dot" aria-hidden="true"></span> En producción</span>
+              <span class="badge">Fullstack</span>
+            </div>
+            <p class="project-kicker">Millennium Innova · DNT</p>
+            <h3>Centro de Control IT</h3>
+            <p>
+              Aplicación interna para centralizar la operativa de un taller IT: entradas de equipos, llamadas y
+              pedidos en un único panel, con métricas, filtros, notificaciones y exportación de informes a PDF y
+              Word.
+            </p>
+
+            <details class="case-study">
+              <summary>Ver caso de estudio</summary>
+              <div class="case-grid">
+                <div>
+                  <h4>Reto</h4>
+                  <p>Sustituir el seguimiento manual de entradas, llamadas y pedidos por una única fuente de
+                    verdad.</p>
+                </div>
+                <div>
+                  <h4>Solución</h4>
+                  <p>SPA en React + TypeScript con API FastAPI y SQLAlchemy: filtros por estado y prioridad,
+                    métricas en vivo y exportación de informes.</p>
+                </div>
+                <div>
+                  <h4>Resultado</h4>
+                  <p>Operativa centralizada y trazabilidad de cada registro en un único panel.</p>
+                </div>
+              </div>
+            </details>
+
+            <ul class="tags" aria-label="Tecnologías del proyecto">
+              <li>React 19</li>
+              <li>TypeScript</li>
+              <li>Tailwind</li>
+              <li>FastAPI</li>
+              <li>SQLAlchemy</li>
+              <li>SQLite</li>
+            </ul>
+
+            <div class="project-actions">
+              <a class="project-link" href="https://milleniuminnova-centro-control-it-f.vercel.app" target="_blank"
+                rel="noopener">Ver demo <span aria-hidden="true">→</span></a>
+              <a class="project-link project-link--muted" href="https://github.com/Israelapp/Millenium_innova-centro-control-it"
+                target="_blank" rel="noopener">Código <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <div class="projects-grid">
+          <!-- Duky Barber -->
+          <article class="project reveal">
+            <div class="project-visual" aria-hidden="true">
+              <div class="mock mock-booking">
+                <div class="mock-topbar">
+                  <span class="mock-dots"><i></i><i></i><i></i></span>
+                  <span class="mock-url">dukybarber.es</span>
+                </div>
+                <div class="mock-booking-body">
+                  <div class="mock-booking-copy">
+                    <span class="mock-eyebrow">BARBERÍA</span>
+                    <span class="mock-h">Tu corte,<br>tu hora.</span>
+                    <span class="mock-line"></span>
+                    <span class="mock-line short"></span>
+                    <span class="mock-pill mock-pill--inline">Reservar cita</span>
+                  </div>
+                  <div class="mock-calendar">
+                    <span class="mock-cal-month">Diciembre</span>
+                    <div class="mock-cal-grid">
+                      <i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i>
+                      <i>8</i><i class="is-active">9</i><i>10</i><i>11</i><i>12</i><i>13</i><i>14</i>
+                      <i>15</i><i>16</i><i>17</i><i>18</i><i>19</i><i>20</i><i>21</i>
+                    </div>
+                    <div class="mock-slots">
+                      <span>10:00</span><span class="is-active">10:30</span><span>11:00</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-badges">
+                <span class="badge badge-live"><span class="dot" aria-hidden="true"></span> En producción</span>
+                <span class="badge">Freelance</span>
+              </div>
+              <p class="project-kicker">Duky Barber</p>
+              <h3>Reservas online para barbería</h3>
+              <p>Sistema de reservas 24/7 para una barbería real: selección de fecha y hora, confirmación por email
+                y panel de administración con métricas y avisos.</p>
+              <ul class="tags" aria-label="Tecnologías del proyecto">
+                <li>React</li>
+                <li>Vite</li>
+                <li>Flask</li>
+                <li>SQLAlchemy</li>
+                <li>SQLite</li>
+                <li>Resend</li>
+              </ul>
+              <div class="project-actions">
+                <a class="project-link" href="https://www.dukybarber.es/" target="_blank" rel="noopener">Ver demo
+                  <span aria-hidden="true">→</span></a>
+                <a class="project-link project-link--muted"
+                  href="https://github.com/Israelapp/appweb_dukybarber_frontend" target="_blank" rel="noopener">Código
+                  <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Camacho Store -->
+          <article class="project reveal">
+            <div class="project-visual" aria-hidden="true">
+              <div class="mock mock-store">
+                <div class="mock-topbar">
+                  <span class="mock-dots"><i></i><i></i><i></i></span>
+                  <span class="mock-url">camacho-store.com</span>
+                </div>
+                <div class="mock-store-body">
+                  <div class="mock-store-head">
+                    <span class="mock-h">Inventario</span>
+                    <span class="mock-pill">+ Pedido</span>
+                  </div>
+                  <div class="mock-stock">
+                    <div class="mock-stock-row">
+                      <span class="mock-bottle" aria-hidden="true"></span>
+                      <div><span class="mock-line"></span><small>Garrafón 20 L</small></div>
+                      <i class="mock-tag ok">32 uds</i>
+                    </div>
+                    <div class="mock-stock-row">
+                      <span class="mock-bottle" aria-hidden="true"></span>
+                      <div><span class="mock-line short"></span><small>Garrafón 12 L</small></div>
+                      <i class="mock-tag warn">8 uds</i>
+                    </div>
+                    <div class="mock-stock-row">
+                      <span class="mock-bottle" aria-hidden="true"></span>
+                      <div><span class="mock-line"></span><small>Botella 1,5 L</small></div>
+                      <i class="mock-tag ok">54 uds</i>
+                    </div>
+                  </div>
+                  <div class="mock-progress"><span style="--w:72%"><em>Ventas</em></span></div>
+                  <div class="mock-progress"><span style="--w:48%"><em>Reservas</em></span></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-badges">
+                <span class="badge badge-live"><span class="dot" aria-hidden="true"></span> En producción</span>
+                <span class="badge">Venezuela</span>
+              </div>
+              <p class="project-kicker">Camacho Store</p>
+              <h3>Gestión para negocio de agua</h3>
+              <p>Aplicación real para una pequeña empresa de recarga de agua en Venezuela: reservas, inventario,
+                clientes, pagos y reportes en PDF, con dashboard en vivo, acceso por QR y asistente con IA.</p>
+              <ul class="tags" aria-label="Tecnologías del proyecto">
+                <li>Next.js</li>
+                <li>TypeScript</li>
+                <li>Supabase</li>
+                <li>Flask</li>
+                <li>SQLAlchemy</li>
+                <li>ReportLab</li>
+              </ul>
+              <div class="project-actions">
+                <a class="project-link" href="https://www.camacho-store.com/" target="_blank"
+                  rel="noopener">Ver demo <span aria-hidden="true">→</span></a>
+                <a class="project-link project-link--muted" href="https://github.com/Israelapp/appweb-camacho-store"
+                  target="_blank" rel="noopener">Código <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PetCare -->
+          <article class="project reveal">
+            <div class="project-visual" aria-hidden="true">
+              <div class="mock mock-pets">
+                <div class="mock-topbar">
+                  <span class="mock-dots"><i></i><i></i><i></i></span>
+                  <span class="mock-url">pet-care</span>
+                </div>
+                <div class="mock-pets-body">
+                  <div class="mock-pets-hero">
+                    <span class="mock-paw">🐾</span>
+                    <div>
+                      <span class="mock-eyebrow">PETCARE</span>
+                      <span class="mock-h">Cuidado<br>a su medida.</span>
+                    </div>
+                  </div>
+                  <div class="mock-pet-cards">
+                    <div><span>🦴</span><small>Alimentación</small></div>
+                    <div><span>💉</span><small>Salud</small></div>
+                    <div><span>🛁</span><small>Higiene</small></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-badges">
+                <span class="badge">Colaborativo</span>
+                <span class="badge">Proyecto final</span>
+              </div>
+              <p class="project-kicker">4Geeks Academy</p>
+              <h3>PetCare AppWeb</h3>
+              <p>Aplicación web de cuidado de mascotas desarrollada en equipo como proyecto final del bootcamp:
+                frontend en Next.js y API en Flask.</p>
+              <ul class="tags" aria-label="Tecnologías del proyecto">
+                <li>Next.js</li>
+                <li>React</li>
+                <li>Tailwind</li>
+                <li>Flask</li>
+                <li>JWT</li>
+                <li>MySQL</li>
+              </ul>
+              <div class="project-actions">
+                <a class="project-link" href="https://pet-care136-delta.vercel.app/" target="_blank" rel="noopener">Ver
+                  demo <span aria-hidden="true">→</span></a>
+                <a class="project-link project-link--muted" href="https://github.com/Israelapp/pet_care136"
+                  target="_blank" rel="noopener">Código <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- More -->
+          <article class="project project-more reveal">
+            <div class="project-more-inner">
+              <span class="project-more-icon" aria-hidden="true">↗</span>
+              <h3>Más proyectos</h3>
+              <p>Prácticas, ejercicios y experimentos: APIs REST con Flask, testing con Jest, interfaces en React y
+                más.</p>
+              <a class="project-link" href="https://github.com/Israelapp?tab=repositories" target="_blank"
+                rel="noopener">Explorar GitHub <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
         </div>
       </div>
+    </section>
 
-      <!-- Proyecto de ejemplo 2 -->
-      <div class="project-card reveal" style="transition-delay:0.1s">
-        <div class="project-num">02 — proyecto</div>
-        <h3>PetCare AppWeb</h3>
-        <p>Proyecto Realizado de manera colaborativa.</p>
-        <div class="project-footer">
-          <div class="project-tags">
-            <span class="tag">Html</span>
-            <span class="tag">CCS</span>
-            <span class="tag">JavaScript</span>
-            <span class="tag">React</span>
+    <!-- Stack -->
+    <section class="section" id="stack" aria-labelledby="stack-title">
+      <div class="container">
+        <p class="section-label reveal">// stack</p>
+        <div class="section-head">
+          <h2 class="section-title reveal" id="stack-title">Con qué trabajo</h2>
+          <p class="section-desc reveal">Herramientas que uso a diario para llevar una idea desde el modelo de datos
+            hasta producción.</p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <rect x="2.5" y="4" width="19" height="13" rx="2" />
+                <path d="M8 21h8M12 17v4M6 8.5l2.5 2L6 12.5M12 12.5h5" />
+              </svg>
+            </div>
+            <h3>Frontend</h3>
+            <p>Interfaces rápidas, responsive y accesibles, con componentes reutilizables.</p>
+            <ul class="tags">
+              <li>React</li>
+              <li>TypeScript</li>
+              <li>JavaScript</li>
+              <li>Next.js</li>
+              <li>Tailwind</li>
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>Vite</li>
+            </ul>
           </div>
-          <div class="project-tags">
-            <span class="tag">Python</span>
-            <span class="tag">MySQL</span>
-            <span class="tag">Flask</span>
+
+          <div class="skill-card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <ellipse cx="12" cy="5.5" rx="7.5" ry="3" />
+                <path d="M4.5 5.5v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-6" />
+                <path d="M4.5 11.5v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-6" />
+              </svg>
+            </div>
+            <h3>Backend</h3>
+            <p>APIs REST limpias, autenticación y lógica de negocio bien separada.</p>
+            <ul class="tags">
+              <li>Python</li>
+              <li>FastAPI</li>
+              <li>Flask</li>
+              <li>Node.js</li>
+              <li>Express</li>
+              <li>REST</li>
+              <li>JWT</li>
+            </ul>
           </div>
-          <a href="https://pet-care136-delta.vercel.app/" class="project-link">Ver proyecto →</a>
+
+          <div class="skill-card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <ellipse cx="12" cy="5.5" rx="7.5" ry="3" />
+                <path d="M4.5 5.5v13c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-13" />
+                <path d="M4.5 12c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3" />
+              </svg>
+            </div>
+            <h3>Datos</h3>
+            <p>Modelado, consultas y persistencia con bases relacionales y documentales.</p>
+            <ul class="tags">
+              <li>PostgreSQL</li>
+              <li>MySQL</li>
+              <li>MongoDB</li>
+              <li>SQLAlchemy</li>
+              <li>Redis</li>
+              <li>SQL</li>
+            </ul>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M12 2.5 21 7v10l-9 4.5L3 17V7l9-4.5Z" />
+                <path d="m3 7 9 4.5L21 7M12 11.5V21.5" />
+              </svg>
+            </div>
+            <h3>Herramientas</h3>
+            <p>Flujo de trabajo con Git, despliegues en la nube y entornos Linux.</p>
+            <ul class="tags">
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>Docker</li>
+              <li>Linux</li>
+              <li>Vercel</li>
+              <li>ESLint</li>
+              <li>Jest</li>
+            </ul>
+          </div>
         </div>
       </div>
+    </section>
 
-      <!-- Slot vacío — para que el usuario añada su propio proyecto -->
-      <!-- Proyecto de ejemplo 3 -->
-      <div class="project-card reveal" style="transition-delay:0.2s">
-        <div class="project-num">03 — proyecto</div>
-        <h3>Camacho Store</h3>
-        <p>Sistema de gestión para un negocio de recargas de agua: inventario, reservas, clientes, pagos y reportes en
-          PDF, con panel de control con estadísticas.</p>
-        <div class="project-footer">
-          <div class="project-tags">
-            <span class="tag">Next.js</span>
-            <span class="tag">TypeScript</span>
-            <span class="tag">Tailwind</span>
-            <span class="tag">Python</span>
-            <span class="tag">Flask</span>
-          </div>
-          <a href="https://appweb-camacho-store.vercel.app/" class="project-link">Ver proyecto →</a>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- Contact -->
     <!-- Contact -->
-  <section id="contact">
-    <div class="contact-card reveal">
-      <p class="section-label" style="margin-bottom:1rem">// contacto</p>
-      <h2>¿Trabajamos<br><span
-          style="background:linear-gradient(135deg,var(--accent),var(--accent2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">juntos?</span>
-      </h2>
-      <p>
-        Estoy buscando mi primera oportunidad como desarrollador. Si tienes un proyecto
-        o una vacante, estaré encantado de hablar contigo.
-      </p>
+    <section class="section" id="contacto" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-copy">
+            <p class="section-label">// contacto</p>
+            <h2 id="contact-title">¿Construimos<br><span class="gradient-text">algo juntos?</span></h2>
+            <p>
+              Estoy buscando mi primera oportunidad como desarrollador fullstack. Si tienes una vacante o un
+              proyecto en mente, estaré encantado de hablar contigo.
+            </p>
+            <div class="contact-direct">
+              <a href="mailto:israelcastillo14c@email.com">israelcastillo14c@email.com</a>
+              <span class="contact-sep" aria-hidden="true">·</span>
+              <span class="contact-time" id="localTime">España</span>
+            </div>
+            <div class="contact-links">
+              <a class="btn btn-ghost" href="https://github.com/Israelapp" target="_blank" rel="noopener">GitHub <span
+                  aria-hidden="true">↗</span></a>
+              <a class="btn btn-ghost"
+                href="https://www.linkedin.com/in/israel-alfonso-castillo-montes-de-oca-89a504352/" target="_blank"
+                rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
 
-      <form action="https://formspree.io/f/mgavewld" method="POST" class="contact-form">
-        <input type="text" name="name" placeholder="Tu nombre" required>
-        <input type="email" name="email" placeholder="Tu correo" required>
-        <textarea name="message" placeholder="Tu mensaje" rows="5" required></textarea>
-        <button type="submit" class="btn-primary">Enviar mensaje →</button>
-      </form>
-
-      <div class="contact-links">
-        <a href="mailto:israelcastillo14c@email.com" class="btn-ghost">israelcastillo14c@email.com</a>
-        <a href="https://github.com/Israelapp" class="btn-ghost" target="_blank">GitHub</a>
-        <a href="https://www.linkedin.com/in/israel-alfonso-castillo-montes-de-oca-89a504352/" class="btn-ghost" target="_blank">LinkedIn</a>
+          <form class="contact-form" id="contactForm" action="https://formspree.io/f/mgavewld" method="POST">
+            <div class="field">
+              <label for="name">Nombre</label>
+              <input id="name" name="name" type="text" autocomplete="name" placeholder="Tu nombre" required>
+            </div>
+            <div class="field">
+              <label for="email">Correo</label>
+              <input id="email" name="email" type="email" autocomplete="email" placeholder="tu@correo.com" required>
+            </div>
+            <div class="field">
+              <label for="message">Mensaje</label>
+              <textarea id="message" name="message" rows="4" placeholder="Cuéntame qué tienes en mente…"
+                required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Enviar mensaje <span aria-hidden="true">→</span></button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
       </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><span class="logo-mark" aria-hidden="true">&lt;/&gt;</span> Israel Castillo — <span id="year">2026</span></p>
+      <p>Diseñado y construido por mí, de principio a fin.</p>
+      <a class="to-top" href="#inicio">Volver arriba <span aria-hidden="true">↑</span></a>
     </div>
-  </section>
-
-  <footer>
-    <span>&lt;Israel Castillo /&gt; — 2026</span>
-    <span>Hecho con ❤️ y mucho código</span>
   </footer>
-  <script src="app.js"></script>
 
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Volver arriba">
+    <span aria-hidden="true">↑</span>
+  </button>
+
+  <script src="app.js"></script>
 </body>
 
 </html>
